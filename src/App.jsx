@@ -65,7 +65,7 @@ const App = () => {
           </div>
         </form>
         {/* weather image */}
-        <div className="mt-2 sm:mt-4 mb-2">
+        <div className="mt-3 sm:mt-4 mb-2">
           <img
             src={weatherImg}
             alt="weather condition icon"
@@ -84,7 +84,7 @@ const App = () => {
           </h3>
         </div>
         {/*matrics*/}
-        <div className="bg-black/22 border-1 border-black/20 mt-5 sm:mt-9 p-3 sm:p-4 -mb-2 rounded-xl hover:bg-black/30">
+        <div className="bg-black/22 border-1 border-black/20 mt-7 sm:mt-9 p-3 sm:p-4 -mb-1 rounded-xl hover:bg-black/30">
           {/* humidity */}
           <div className="flex justify-between">
             <div className="flex">
