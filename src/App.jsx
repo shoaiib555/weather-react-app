@@ -34,8 +34,8 @@ const App = () => {
   };
   return (
     <div className="min-h-dvh w-full bg-gray-500 flex justify-center items-center p-3">
-      <div className="bg-linear-to-br from-slate-950 to-emerald-950 w-full max-w-[420px] px-4 sm:px-5 py-7 sm:py-8 rounded-xl shadow-2xl shadow-gray-800">
-        <h1 className="text-amber-400 text-xl sm:text-3xl custom-font tracking-wider font-semibold text-center mb-8 sm:mb-10">
+      <div className="bg-linear-to-br from-slate-900 to-emerald-950 w-full max-w-[420px] px-4 sm:px-5 py-7 sm:py-8 rounded-xl shadow-2xl">
+        <h1 className="text-amber-400 text-2xl font-bold sm:text-3xl custom-font tracking-wider  text-center mb-8 sm:mb-10">
           Weather Forecast
         </h1>
         <form onSubmit={handleSubmit}>
@@ -74,18 +74,18 @@ const App = () => {
         </div>
         {/* temp & city */}
         <div>
-          <h1 className="text-amber-100 text-2xl sm:text-4xl font-bold text-center custom-font">
+          <h1 className="text-amber-100 text-3xl font-bold sm:text-4xl text-center custom-font">
             {weatherObject
               ? `${Math.round(weatherObject.main.temp)} °C`
               : "--°C"}
           </h1>
-          <h3 className="text-amber-400 text-xl sm:text-2xl font-semibold custom-font tracking-wider text-center mt-2">
+          <h3 className="text-amber-400 text-2xl sm:text-3xl font-semibold custom-font tracking-wider text-center mt-2">
             {weatherObject ? weatherObject.name : "--City"}
           </h3>
         </div>
         {/*matrics*/}
-        <div className="bg-black/22 border-1 border-black/20 mt-7 sm:mt-9 p-3 sm:p-4 -mb-1 rounded-xl hover:bg-black/30">
-          {/* humidity */}
+        <div className="bg-black/15 border-1 border-black/15 mt-8 sm:mt-9 p-3 sm:p-4 -mb-1 rounded-xl hover:bg-black/30">
+          {/* humidity & wind-speed */}
           <div className="flex justify-between">
             <div className="flex">
               <WiHumidity className="h-9 w-9 text-slate-50" />
@@ -98,7 +98,6 @@ const App = () => {
                 </p>
               </div>
             </div>
-            {/* wind-speed  */}
             <div className="flex gap-2">
               <FiWind className="h-8 w-8 text-slate-50" />
               <div className="flex flex-col ">
@@ -113,8 +112,8 @@ const App = () => {
               </div>
             </div>
           </div>
-          {/* pressure */}
-          <div className="flex justify-between mt-3 sm:mt-4">
+          {/* pressure & visibility */}
+          <div className="flex justify-between mt-4">
             <div className="flex">
               <WiBarometer className="h-9 w-9 text-slate-50 text-left" />
               <div className="flex flex-col">
@@ -128,7 +127,6 @@ const App = () => {
                 </p>
               </div>
             </div>
-            {/* visibility */}
             <div className="flex gap-2 mr-6">
               <MdVisibility className="h-6 w-6 text-slate-50" />
               <div className="flex flex-col ">
